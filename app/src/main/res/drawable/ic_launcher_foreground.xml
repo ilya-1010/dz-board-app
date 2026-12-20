@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Белый дневник -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,30 h36 a4,4 0 0 1 4,4 v40 a4,4 0 0 1 -4,4 h-36 a4,4 0 0 1 -4,-4 v-40 a4,4 0 0 1 4,-4 z" />
+
+    <!-- Корешок -->
+    <path
+        android:fillColor="#D2DCF0"
+        android:pathData="M40,30 h3 v48 h-3 z" />
+
+    <!-- Строчки -->
+    <path android:fillColor="#123A7A" android:pathData="M48,42 h22 v3 h-22 z" />
+    <path android:fillColor="#123A7A" android:pathData="M48,50 h22 v3 h-22 z" />
+    <path android:fillColor="#123A7A" android:pathData="M48,58 h22 v3 h-22 z" />
+
+    <!-- Галочка -->
+    <path
+        android:pathData="M48,66 L54,72 L66,58"
+        android:strokeColor="#28A745"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Снежинки по углам -->
+    <path
+        android:pathData="M20,18 L24,26 M24,18 L20,26 M22,16 L22,28"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M86,16 L89,22 M89,16 L86,22 M87.5,14 L87.5,24"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M20,84 L23,90 M23,84 L20,90 M21.5,82 L21.5,92"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.4"
+        android:strokeLineCap="round" />
+</vector>
